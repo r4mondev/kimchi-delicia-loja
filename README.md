@@ -1,18 +1,18 @@
 # Kimchi Delícia
 
-Vitrine de uma loja de culinária coreana. A página reúne um catálogo de pratos, um cardápio com preços, depoimentos e um formulário de contato.
+A responsive storefront for a Korean food shop. Visitors can browse dishes, compare menu prices, read customer testimonials, and preview a contact form.
 
-**[Visitar a loja](https://kimchi-delicia-loja.vercel.app/)** · [Explorar o HTML](./index.html) · [Ver os estilos](./styles.css)
+**[View the storefront](https://kimchi-delicia-loja.vercel.app/)** · [HTML](./index.html) · [CSS](./styles.css)
 
-## Do computador ao celular
+## Responsive layout
 
-O catálogo usa Flexbox para distribuir os produtos. Experimente reduzir a janela do navegador e observar como as fotos, os textos e os preços se reorganizam.
+The catalog uses Flexbox. Resize the browser to see how product photos, text, and menu prices adapt to the available space.
 
-| Largura da tela | Organização da página |
+| Screen width | Layout |
 | --- | --- |
-| Até 1023 px | A apresentação da loja e os depoimentos passam para uma coluna. Os produtos ocupam metade da linha. |
-| Até 640 px | Cada produto ocupa uma linha inteira e o texto do cardápio fica mais compacto. |
+| Up to 1023 px | The shop introduction and testimonials stack vertically. Product cards share the row in pairs. |
+| Up to 640 px | Each product fills one row and the menu uses smaller text. |
 
-## Execução local
+## Run locally
 
-Abra `index.html` mantendo a pasta `images` e o arquivo `styles.css` no mesmo diretório. O projeto demonstra a interface da loja. O carrinho e o formulário são elementos visuais, sem processamento de pedidos ou mensagens.
+Open `index.html` with `styles.css` and the `images` folder in the same directory. The shopping cart and contact form are interface mockups. They do not process orders or send messages.
